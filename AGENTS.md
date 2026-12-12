@@ -28,3 +28,17 @@ Module instructions: [frontend](frontend/AGENTS.md), [backend](backend/AGENTS.md
 - When feedback reveals a reusable working preference, propose an update to the relevant agent instruction. Prefer revising an existing rule over adding one.
 - Keep docs aligned with behavior and record significant architecture decisions in `docs/decisions/`.
 - Report changes, validation results and limitations, local run steps, and material architectural trade-offs. Never claim unrun checks passed.
+
+## Agent skills
+
+### Issue tracker
+
+Issues live in GitHub Issues for PatyCu/calico, managed with the `gh` CLI. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default five-role vocabulary: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: root `GLOSSARY.md` and ADRs in `docs/decisions/`. See `docs/agents/domain.md`.
