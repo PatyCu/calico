@@ -17,8 +17,16 @@ A recurring private conversation between the EM and one Direct. It is the EM's m
 _Avoid_: 1:1, one-on-one, check-in
 
 **Evidence**:
-A concrete, dated observation about a Direct's work or behaviour that later supports an assessment.
+A concrete, dated observation about one Direct's work or behaviour, confirmed by the EM, that later supports an assessment. It states what happened, not a judgement of it.
 _Avoid_: Note, data point
+
+**Candidate Evidence**:
+An observation the AI proposes as Evidence that the EM has not yet confirmed. It is not Evidence until the EM confirms it.
+_Avoid_: Draft evidence, suggestion
+
+**Feedback**:
+Something another person said about a Direct, relayed by the EM and attributed to whoever said it.
+_Avoid_: Peer review, 360
 
 **Performance Framework**:
 The company's written expectations for performance: career ladder, competencies, rating scale and review template.
