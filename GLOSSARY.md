@@ -52,6 +52,10 @@ _Avoid_: Ladder, rubric, matrix
 A subject the EM intends to raise in a future 1on1 with a Direct.
 _Avoid_: Action item, agenda item
 
+**Prep**:
+What Calico shows the EM before a 1on1 with one Direct: their Follow-up Topics, Evidence Gaps and Activity Changes.
+_Avoid_: Briefing, agenda
+
 **Review**:
 The periodic written assessment of one Direct's performance over a cycle.
 _Avoid_: Report, appraisal, evaluation

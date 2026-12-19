@@ -8,4 +8,4 @@ The New Conversation screen sends a sentence to the backend and displays its ech
 
 ## Planned scope
 
-The MVP centers on conversations, agent tools, artifacts, attachments, and external connections. Artifacts hold current content only; versioning is outside the MVP. Milestone sequencing belongs in [PROGRESS](../PROGRESS.md).
+See [v1 scope](v1-scope.md).

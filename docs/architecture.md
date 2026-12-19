@@ -18,6 +18,6 @@ Semantic CSS tokens define light and dark themes. System is the default. A stati
 
 ## Future boundaries
 
-- Providers: begin with OpenAI behind a thin adapter. Keep provider types behind internal request/event contracts and capability discovery.
+- Providers: begin with the Anthropic Messages format behind a thin adapter, configured by base URL, key and model. Keep provider types behind internal request/event contracts and capability discovery.
 - Tools: explicit contracts must support inbound and outbound MCP adapters.
 - Conversations, agent runtime, artifacts, and connectors gain domain boundaries when implemented.
