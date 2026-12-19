@@ -28,6 +28,22 @@ _Avoid_: Draft evidence, suggestion
 Something another person said about a Direct, relayed by the EM and attributed to whoever said it.
 _Avoid_: Peer review, 360
 
+**Evidence Gap**:
+A stretch in which the EM's Evidence about a Direct is missing or breaks from its usual rhythm or subjects. It describes the EM's record, not the Direct.
+_Avoid_: Blind spot, outlier
+
+**Activity**:
+A Direct's weekly counts of merged pull requests, pull request reviews given and resolved Jira issues, each linked to the items behind it. It is never Evidence.
+_Avoid_: Throughput, productivity, metrics
+
+**Activity Change**:
+A sharp change in a Direct's Activity against that Direct's own baseline, flagged for the EM to explain.
+_Avoid_: Outlier, anomaly, drop
+
+**Context Label**:
+The EM's note explaining an Activity Change, such as a vacation. It is context, not Evidence.
+_Avoid_: Annotation, excuse, triage label
+
 **Performance Framework**:
 The company's written expectations for performance: career ladder, competencies, rating scale and review template.
 _Avoid_: Ladder, rubric, matrix
